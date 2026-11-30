@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.3.2
+Date: 2026-11-30
+  Bugfixes:
+    - [locale] Lignumis deep miner is "Глубинная шахта", Foliax glass fibers and worker robot speed no longer read like 248k fiberglass and the base technology
+---------------------------------------------------------------------------------------------------
 Version: 1.3.1
 Date: 2026-11-30
   Bugfixes:
