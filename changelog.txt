@@ -1,4 +1,16 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.3.1
+Date: 2026-11-30
+  Bugfixes:
+    - [locale] Azoth is "алхимический азот" in every Iridescent Industry string, game terms in the strings left, and the table fixes the first pass missed
+    - [locale] broken tags and line breaks, wrong numbers and meanings that players see, and Foliax belts, loader, battery and machines no longer named like the vanilla ones
+    - [locale] Foliax in our own file, with whole Russian names instead of word-by-word references, game terms, and Latin plant names that read as names
+    - [locale] game terms and fuller descriptions in the rus-perevod, ru-planets-and-more, RULocale_fromSLL and locale_ru strings, and live explosive biters named like their corpses
+    - [locale] game terms, current English and natural Russian in the rest of the russianlocalizationpalnet strings, through our own files
+    - [locale] new Russian for Abacayba, Skewer Shattered Planet, UMR, Toxic biters, Alchemy Khemia and Dea Dia in our own files, in game terms and with matching names for buildings and their recipes
+    - [locale] our own files follow game terms, drop strings of settings and items the mods no longer have, and Muria chloride salts are in Russian again
+    - [locale] Voidcraft, Iridescent Industry and Arcanyx share one vocabulary: "пустотное ремесло", "пустотная мастерская", "пустотный флюс", "когерентность", and Azoth is "Алхимический азот"
+---------------------------------------------------------------------------------------------------
 Version: 1.3.0
 Date: 2026-11-26
   Features:
