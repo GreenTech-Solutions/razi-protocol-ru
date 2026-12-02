@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.3.3
+Date: 2026-12-02
+  Bugfixes:
+    - [locale] Foliax technology Pelagos sirens rum names the rum itself instead of an item reference the English does not have
+---------------------------------------------------------------------------------------------------
 Version: 1.3.2
 Date: 2026-11-30
   Bugfixes:
