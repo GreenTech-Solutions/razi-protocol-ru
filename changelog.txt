@@ -1,13 +1,8 @@
 ---------------------------------------------------------------------------------------------------
-Version: 1.3.4
-Date: 2026-12-08
-  Info:
-    - The changelog is rewritten in plain words for players, and every version lists the mods it made required, optional, incompatible or removed.
----------------------------------------------------------------------------------------------------
 Version: 1.3.3
 Date: 2026-12-02
   Locale:
-    - The Foliax technology Pelagos sirens rum names the rum itself, as the English text does.
+    - Fixed the name of the Foliax technology Pelagos sirens rum.
 ---------------------------------------------------------------------------------------------------
 Version: 1.3.2
 Date: 2026-11-30
@@ -21,7 +16,7 @@ Date: 2026-11-30
     - Voidcraft, Iridescent Industry and Arcanyx share one vocabulary: "пустотное ремесло", "пустотная мастерская", "пустотный флюс", "когерентность". Azoth is "Алхимический азот" everywhere.
     - Foliax has its own translation with whole Russian names, game terms and readable Latin plant names. Its belts, loader, battery and machines no longer share names with the vanilla ones.
     - New Russian for Abacayba, Skewer Shattered Planet, UMR, Toxic biters, Alchemy Khemia and Dea Dia, with matching names for buildings and their recipes.
-    - Game terms, current English and natural Russian in the strings taken from rus-perevod, ru-planets-and-more, RULocale_fromSLL, locale_ru and russianlocalizationpalnet. Live explosive biters are named like their corpses.
+    - Fixed game terms and outdated or awkward translations in strings from other Russian packs. Explosive biters and their corpses have the same names.
     - Fixed broken tags and line breaks, wrong numbers and wrong meanings. Strings of settings and items the mods no longer have are gone, and Muria chloride salts are in Russian again.
 ---------------------------------------------------------------------------------------------------
 Version: 1.3.0
@@ -48,4 +43,3 @@ Version: 1.0.0
 Date: 2026-11-18
   Features:
     - Russian for the mods of Razi Protocol in one mod, built from five translation packs.
-    - A thumbnail, and in-game and portal descriptions in Russian with an English part.
