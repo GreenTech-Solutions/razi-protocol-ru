@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.3.6
+Date: 2026-12-12
+  Locale:
+    - Names of UMR and UFP buildings, items, recipes and technologies no longer carry the UMR and UFP tags
+    - UFP heavy water, electrolyser, antimatter artillery shell and void engine equipment no longer share names with items of other mods
+---------------------------------------------------------------------------------------------------
 Version: 1.3.5
 Date: 2026-12-09
   Info:
