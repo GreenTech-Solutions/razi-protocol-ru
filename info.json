@@ -8,6 +8,7 @@
   "factorio_version": "2.1",
   "dependencies": [
     "base >= 2.1.0",
+    "(?) 248k-Redux",
     "(?) BottleneckLite",
     "(?) Explosive_biters",
     "(?) LithiumBattery",
@@ -26,6 +27,7 @@
     "(?) planetaris-tellus",
     "(?) razi_lib",
     "(?) rec-blue-plus",
-    "(?) slp-dyson-sphere-reworked-fork"
+    "(?) slp-dyson-sphere-reworked-fork",
+    "(?) usnr"
   ]
 }
