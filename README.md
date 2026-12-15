@@ -14,14 +14,14 @@ Most strings are taken from five Russian translation packs on the mod portal:
 | [RULocale_fromSLL](https://mods.factorio.com/mod/RULocale_fromSLL) | 1.2.0 | S-L-L | The Unlicense |
 | [locale_ru](https://mods.factorio.com/mod/locale_ru) | 0.0.19 | KeySiVi | MIT |
 
-A string is included only when neither the mod itself nor Razi Protocol has its own Russian for it, so translations that ship with the mods always come first. Strings that none of the packs cover are translated by hand.
+A generated string is included only when neither the mod itself nor Razi Protocol has its own Russian for it, so the packs never replace translations that ship with the mods. Strings that none of the packs cover are translated by hand. Hand-written strings can also replace a mod's own Russian where it differs from the rest of the pack, like tier names with MK in Latin.
 
 ## Files
 
 | File | Contents |
 | --- | --- |
 | `locale/ru/<pack>--<file>.cfg` | strings from a pack, generated; overwritten on every rebuild |
-| `locale/ru/<mod>.cfg` | hand-written strings; they replace a pack's string for the same key |
+| `locale/ru/<mod>.cfg` | hand-written strings; they replace a pack's string, or the mod's own Russian, for the same key |
 
 Hidden optional dependencies `(?)` in `info.json` make this mod load after the mods whose Russian it completes, so its strings take effect.
 
