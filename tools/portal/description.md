@@ -12,10 +12,6 @@
 
 Ручные строки иногда заменяют перевод отдельного мода, чтобы термины совпадали с остальной сборкой. Например, латинское «MK» в названиях уровней заменено на кириллическое «МК». Если у Razi Protocol есть та же строка, главным остаётся его перевод.
 
-## Настройки
-
-Своих настроек у мода нет.
-
 ## Совместимость
 
 Нужна только Factorio 2.1: Space Age и Razi Protocol не обязательны. Строки для модов, которых у вас нет, игра просто не использует.
@@ -55,10 +51,6 @@ Choose Russian in the Factorio settings. You can add or remove this mod in an ex
 Some strings come from five Russian translation packs on the mod portal. When I build the mod, such a string is taken only where neither the mod itself nor Razi Protocol has its own Russian. I translated by hand the strings that no pack covers, and revised some of the pack strings.
 
 A hand-written string sometimes replaces a mod's own Russian, so that the terms match the rest of the pack. For example, the Latin "MK" in tier names becomes the Cyrillic "МК". If Razi Protocol has the same string, its translation takes priority.
-
-## Settings
-
-The mod has no settings of its own.
 
 ## Compatibility
 
