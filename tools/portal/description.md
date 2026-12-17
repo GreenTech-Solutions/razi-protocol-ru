@@ -18,7 +18,7 @@
 
 ## Совместимость
 
-Нужна только сама игра: Space Age и Razi Protocol не обязательны. Строки для модов, которых у вас нет, игра просто не использует.
+Нужна только Factorio 2.1: Space Age и Razi Protocol не обязательны. Строки для модов, которых у вас нет, игра просто не использует.
 
 ## Ошибки и отзывы
 
@@ -52,7 +52,7 @@ Choose Russian in the Factorio settings. You can add or remove this mod in an ex
 
 ## How the translation works
 
-Part of the strings come from five Russian translation packs on the mod portal. When I build the mod, such a string is taken only where neither the mod itself nor Razi Protocol has its own Russian. I translated by hand the strings that no pack covers, and revised some of the pack strings.
+Some strings come from five Russian translation packs on the mod portal. When I build the mod, such a string is taken only where neither the mod itself nor Razi Protocol has its own Russian. I translated by hand the strings that no pack covers, and revised some of the pack strings.
 
 A hand-written string sometimes replaces a mod's own Russian, so that the terms match the rest of the pack. For example, the Latin "MK" in tier names becomes the Cyrillic "МК". If Razi Protocol has the same string, its translation takes priority.
 
@@ -62,7 +62,7 @@ The mod has no settings of its own.
 
 ## Compatibility
 
-This mod needs nothing but the base game: Space Age and Razi Protocol are not required. Strings for mods you do not have are not used.
+This mod needs nothing but Factorio 2.1: Space Age and Razi Protocol are not required. Strings for mods you do not have are not used.
 
 ## Bugs and feedback
 

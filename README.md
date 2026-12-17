@@ -6,7 +6,7 @@ Russian translation for the mods of the Razi Protocol modpack that ship no Russi
 
 ## Where the strings come from
 
-Part of the strings are taken from five Russian translation packs on the mod portal:
+Some strings are taken from five Russian translation packs on the mod portal:
 
 | Pack | Version | Author | License |
 | --- | --- | --- | --- |
