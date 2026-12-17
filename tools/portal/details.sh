@@ -16,8 +16,9 @@ mod=$(info name)
 fields=(
   -F "mod=$mod"
   -F "title=$(info title)"
-  -F "summary=Русская локализация модов сборки Razi Protocol, которые не переведены или переведены не полностью.
-Russian for the mods of the Razi Protocol modpack that ship no Russian or only part of it."
+  -F "summary=Русский перевод модов сборки Razi Protocol, у которых нет русского языка или он неполный. Собран из пяти паков переводов и дополнен вручную.
+
+Russian for the mods of the Razi Protocol modpack that have no Russian or only part of it. Built from five translation packs and hand-written strings."
   -F "description=<$here/description.md"
   -F "category=localizations"
   -F "license=default_mit"
