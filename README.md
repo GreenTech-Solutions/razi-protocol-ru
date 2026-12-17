@@ -1,3 +1,5 @@
+> Players: the description, downloads and discussion are on the [mod portal page](https://mods.factorio.com/mod/razi-protocol-ru).
+
 # Razi Protocol: Russian for the mods
 
 Russian translation for the mods of the Razi Protocol modpack that ship no Russian locale or only part of it. Razi Protocol lists this mod as an optional dependency: install it to play the pack in Russian.
@@ -20,10 +22,16 @@ A generated string is included only when neither the mod itself nor Razi Protoco
 
 | File | Contents |
 | --- | --- |
-| `locale/ru/<pack>--<file>.cfg` | strings from a pack, generated; overwritten on every rebuild |
-| `locale/ru/<mod>.cfg` | hand-written strings; they replace a pack's string, or the mod's own Russian, for the same key |
+| `locale/ru/<pack>--<file>.cfg` | strings from a pack, generated and overwritten on every rebuild |
+| `locale/ru/<mod>.cfg` | hand-written strings. They replace a pack's string, or the mod's own Russian, for the same key |
 
 Hidden optional dependencies `(?)` in `info.json` make this mod load after the mods whose Russian it completes, so its strings take effect.
+
+Razi Protocol loads after this mod (`? razi-protocol-ru` in its `info.json`), so its own Russian wins over both kinds of strings.
+
+## Checks and releases
+
+Checks and releases run through [factorio-mod-tools](https://github.com/GreenTech-Solutions/factorio-mod-tools) (`.github/workflows/release.yml`). Run `factorio-mod-check` locally before a pull request. A pull request with a release-triggering commit needs a `changes/<name>.<type>` fragment or the `no-notes` label (details in the factorio-mod-tools README). The release workflow writes the version and `changelog.txt`, so do not edit them by hand.
 
 A wrong or missing translation: [open an issue](https://github.com/GreenTech-Solutions/razi-protocol-ru/issues).
 
