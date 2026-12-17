@@ -2,15 +2,23 @@
 
 Русский перевод модов сборки [Razi Protocol](https://mods.factorio.com/mod/razi-protocol), у которых нет русского языка или он неполный. Razi Protocol подключает этот мод как необязательную зависимость. Поставьте его, если играете на русском.
 
+## Перед установкой
+
+Выберите русский язык в настройках Factorio. Мод можно добавить в существующее сохранение и убрать из него: он меняет только тексты.
+
 ## Как работает перевод
 
-Большая часть строк собрана из пяти паков переводов с портала. Такие строки добавляются только там, где у самого мода и у Razi Protocol нет своего русского перевода. Строки, которых нет ни в одном паке, я перевёл вручную.
+Часть строк собрана из пяти паков переводов с портала. При сборке такие строки берутся только там, где у самого мода и у Razi Protocol нет своего русского перевода. Строки, которых нет ни в одном паке, я перевёл вручную, а часть строк из паков поправил.
 
-Ручные строки могут заменить и перевод самого мода. Так сделано там, где он расходится с остальной сборкой, например уровни с MK латиницей. Перевод Razi Protocol всегда остаётся главным.
+Ручные строки иногда заменяют перевод отдельного мода, чтобы термины совпадали с остальной сборкой. Например, латинское «MK» в названиях уровней заменено на кириллическое «МК». Если у Razi Protocol есть та же строка, главным остаётся его перевод.
+
+## Настройки
+
+Своих настроек у мода нет.
 
 ## Совместимость
 
-Мод можно добавить в идущую игру и убрать из неё: он меняет только тексты. Обязательных зависимостей кроме игры нет. Строки для модов, которых у вас нет, игра просто не использует.
+Нужна только сама игра: Space Age и Razi Protocol не обязательны. Строки для модов, которых у вас нет, игра просто не использует.
 
 ## Ошибки и отзывы
 
@@ -30,21 +38,31 @@
 | [RULocale_fromSLL](https://mods.factorio.com/mod/RULocale_fromSLL) | S-L-L | The Unlicense |
 | [locale_ru](https://mods.factorio.com/mod/locale_ru) | KeySiVi | MIT |
 
+Тексты лицензий и указания об авторских правах лежат в файле [LICENSE](https://github.com/GreenTech-Solutions/razi-protocol-ru/blob/master/LICENSE).
+
 ---
 
 ## What it is
 
-Russian translation for the mods of the [Razi Protocol](https://mods.factorio.com/mod/razi-protocol) modpack that have no Russian or only part of it. Razi Protocol lists this mod as an optional dependency. Install it if you play in Russian.
+Russian translation for the mods of the [Razi Protocol](https://mods.factorio.com/mod/razi-protocol) modpack that have no Russian localization or are only partially translated. Razi Protocol lists this mod as an optional dependency. Install it if you play in Russian.
+
+## Before you install
+
+Choose Russian in the Factorio settings. You can add or remove this mod in an existing save, as it changes only text.
 
 ## How the translation works
 
-Most strings come from five Russian translation packs on the mod portal. Such a string is added only where neither the mod itself nor Razi Protocol has its own Russian. I translated the strings that no pack covers by hand.
+Part of the strings come from five Russian translation packs on the mod portal. When I build the mod, such a string is taken only where neither the mod itself nor Razi Protocol has its own Russian. I translated by hand the strings that no pack covers, and revised some of the pack strings.
 
-A hand-written string can also replace a mod's own Russian. I do this where it differs from the rest of the pack, for example tier names with MK in Latin. The Russian of Razi Protocol always wins.
+A hand-written string sometimes replaces a mod's own Russian, so that the terms match the rest of the pack. For example, the Latin "MK" in tier names becomes the Cyrillic "МК". If Razi Protocol has the same string, its translation takes priority.
+
+## Settings
+
+The mod has no settings of its own.
 
 ## Compatibility
 
-You can add the mod to a running game or remove it, as it changes only text. It needs nothing but the base game. Strings for mods you do not have are not used.
+This mod needs nothing but the base game: Space Age and Razi Protocol are not required. Strings for mods you do not have are not used.
 
 ## Bugs and feedback
 
