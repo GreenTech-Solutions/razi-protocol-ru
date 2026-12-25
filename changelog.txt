@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.5.0
+Date: 2026-12-25
+  Locale:
+    - Added the missing Russian descriptions and settings of Foliax
+    - Foliax and Khemia have Russian names in the mod list and Factoriopedia
+    - Rocks of Foliax are no longer called cliffs in the map settings
+---------------------------------------------------------------------------------------------------
 Version: 1.4.0
 Date: 2026-12-22
   Locale:
