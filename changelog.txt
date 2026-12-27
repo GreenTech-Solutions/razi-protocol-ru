@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.6.0
+Date: 2026-12-27
+  Locale:
+    - Added the missing Russian texts of Factory Planner and Muria
+    - Military MK2 Science Pack, Science group and Unloading bay range technology have Russian texts
+---------------------------------------------------------------------------------------------------
 Version: 1.5.0
 Date: 2026-12-25
   Locale:
